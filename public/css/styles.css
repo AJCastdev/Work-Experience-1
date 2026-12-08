@@ -833,6 +833,9 @@ img {
    .hero-media {
     width: 50%;
   }
+.footer-grid {
+
+}
 }
 
 @media (max-width: 1155px) {
@@ -973,12 +976,14 @@ img {
     gap: 24px;
     display: flex;
     width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
   }
-  .footer__grid--primary {
-    width: 50%;
+
+  .lead p {
+    font-size: 14px;
+
   }
-  .footer__grid--secondary {
-    width: 50%;
-    margin-top: 8px;
-  }
+ 
 }
