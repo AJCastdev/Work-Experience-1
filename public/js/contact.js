@@ -1,5 +1,7 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+const startedAt = Date.now();
+
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -8,8 +10,12 @@ form.addEventListener('submit', async (event) => {
   button.disabled = true;
   statusEl.textContent = '';
   statusEl.className = 'form-status';
+  
+
+  
 
   const data = Object.fromEntries(new FormData(form));
+  data.startedAt = startedAt;
 
   try {
     const response = await fetch('/contact', {
