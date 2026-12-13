@@ -517,14 +517,6 @@ img {
   border-radius: var(--radius);
 }
 
-/* Playbook */
-
-/* .playbook-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-} */
-
 .playbook-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
