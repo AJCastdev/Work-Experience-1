@@ -18,6 +18,16 @@ app.post('/contact', (req, res) => {
     return res.status(400).json({ ok: false, error: 'Please fill in your name, email and message.' });
   }
 
+  if (req.body.website) {
+    return res.json({ ok: true });
+  }
+
+  const elapsed = (Date.now() - req.body.startedAt) / 1000;
+
+  if (!Number.isFinite(elapsed) || elapsed < 3) {
+    return res.json({ ok: true });
+  }
+
   sendToSupport({ name, email, message });
   res.json({ ok: true });
 });
